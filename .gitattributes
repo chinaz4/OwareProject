@@ -1,0 +1,2 @@
+# Same line endings for everyone, so Windows and Mac don't create fake conflicts
+* text=auto
